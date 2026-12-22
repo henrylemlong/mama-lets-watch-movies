@@ -1,15 +1,15 @@
 {
  "league": "Mama Lets Watch Movies",
- "generatedAt": "2026-12-17T20:59:37+00:00",
- "vultureUpdated": "December 15, 2026",
+ "generatedAt": "2026-12-22T21:23:57+00:00",
+ "vultureUpdated": "December 22, 2026",
  "vultureSource": "https://www.vulture.com/static/leaderboard/production/cmuec30my000h3b7egrtm2p6h.json",
- "totalPlayersOverall": 31031,
+ "totalPlayersOverall": 31066,
  "boxOfficeLive": true,
  "players": [
   {
    "name": "you odyssey that movie",
-   "total": 2115,
-   "estimated": 2115,
+   "total": 2128,
+   "estimated": 2128,
    "other": 0,
    "movies": [
     {
@@ -17,14 +17,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 293442933,
-     "points": 484,
+     "gross": 302162492,
+     "points": 496,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$293.4M",
-       "points": 293
+       "detail": "$302.2M",
+       "points": 302
       },
       {
        "kind": "box",
@@ -84,16 +84,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 1
+       "points": 4
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 483,
+      "box": 492,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 1
+      "other": 4
      }
     },
     {
@@ -149,14 +149,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 98080617,
+     "gross": 96891214,
      "points": 333,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
+       "detail": "$96.9M",
+       "points": 96
       },
       {
        "kind": "box",
@@ -186,16 +186,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 175
+       "points": 177
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 158,
+      "box": 156,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 175
+      "other": 177
      }
     },
     {
@@ -203,13 +203,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 4508323,
+     "gross": 4558358,
      "points": 304,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$4.5M",
+       "detail": "$4.6M",
        "points": 4
       },
       {
@@ -233,14 +233,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 9822687,
-     "points": 149,
+     "gross": 10642051,
+     "points": 150,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$9.8M",
-       "points": 9
+       "detail": "$10.6M",
+       "points": 10
       },
       {
        "kind": "other",
@@ -251,7 +251,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 9,
+      "box": 10,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -311,8 +311,8 @@
   },
   {
    "name": "theonenightayearyoucancallprosciuttojamon",
-   "total": 1847,
-   "estimated": 1847,
+   "total": 1860,
+   "estimated": 1860,
    "other": 0,
    "movies": [
     {
@@ -320,14 +320,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 293442933,
-     "points": 484,
+     "gross": 302162492,
+     "points": 496,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$293.4M",
-       "points": 293
+       "detail": "$302.2M",
+       "points": 302
       },
       {
        "kind": "box",
@@ -387,16 +387,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 1
+       "points": 4
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 483,
+      "box": 492,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 1
+      "other": 4
      }
     },
     {
@@ -452,14 +452,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 22959579,
-     "points": 327,
+     "gross": 23333165,
+     "points": 328,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$23.0M",
-       "points": 22
+       "detail": "$23.3M",
+       "points": 23
       },
       {
        "kind": "other",
@@ -470,7 +470,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 22,
+      "box": 23,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -482,13 +482,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-23",
-     "gross": 56436653,
+     "gross": 56490824,
      "points": 161,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$56.4M",
+       "detail": "$56.5M",
        "points": 56
       },
       {
@@ -595,273 +595,102 @@
    "rank": 2
   },
   {
-   "name": "Odyssey a lot of movies this year",
-   "total": 1579,
-   "estimated": 1579,
-   "other": 0,
-   "movies": [
-    {
-     "title": "The Odyssey",
-     "status": "released before scoring window",
-     "exact": true,
-     "release": "2026-07-17",
-     "gross": null,
-     "points": 405,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 405
-      }
-     ],
-     "boxEligible": false,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 405
-     }
-    },
-    {
-     "title": "You Can See Everything",
-     "status": "in theaters",
-     "exact": true,
-     "release": "2026-10-16",
-     "gross": 98080617,
-     "points": 333,
-     "breakdown": [
-      {
-       "kind": "box",
-       "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
-      },
-      {
-       "kind": "box",
-       "label": "Cleared $25M",
-       "detail": "bonus",
-       "points": 10
-      },
-      {
-       "kind": "box",
-       "label": "Cleared $50M",
-       "detail": "bonus",
-       "points": 15
-      },
-      {
-       "kind": "box",
-       "label": "Cleared $75M",
-       "detail": "bonus",
-       "points": 15
-      },
-      {
-       "kind": "box",
-       "label": "No. 1 at box office",
-       "detail": "1 weekend(s) × 20",
-       "points": 20
-      },
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 175
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 158,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 175
-     }
-    },
-    {
-     "title": "La Bola Negra",
-     "status": "in theaters",
-     "exact": true,
-     "release": "2026-10-16",
-     "gross": 4508323,
-     "points": 304,
-     "breakdown": [
-      {
-       "kind": "box",
-       "label": "Domestic box office",
-       "detail": "$4.5M",
-       "points": 4
-      },
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 300
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 4,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 300
-     }
-    },
-    {
-     "title": "The Debut",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 265,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 265
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 265
-     }
-    },
-    {
-     "title": "I Play Rocky",
-     "status": "in theaters",
-     "exact": true,
-     "release": "2026-11-06",
-     "gross": 32748424,
-     "points": 172,
-     "breakdown": [
-      {
-       "kind": "box",
-       "label": "Domestic box office",
-       "detail": "$32.7M",
-       "points": 32
-      },
-      {
-       "kind": "box",
-       "label": "Cleared $25M",
-       "detail": "bonus",
-       "points": 10
-      },
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 130
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 42,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 130
-     }
-    },
-    {
-     "title": "Once Upon a Time in Harlem",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 50,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 50
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 50
-     }
-    },
-    {
-     "title": "Blue Heron",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 45,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 45
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 45
-     }
-    },
-    {
-     "title": "14th",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 5,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 5
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 5
-     }
-    }
-   ],
-   "rank": 3
-  },
-  {
    "name": "whalefall truther",
-   "total": 1306,
-   "estimated": 1306,
+   "total": 1822,
+   "estimated": 1822,
    "other": 0,
    "movies": [
+    {
+     "title": "Avengers: Doomsday",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-12-18",
+     "gross": 365317242,
+     "points": 515,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$365.3M",
+       "points": 365
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $100M",
+       "detail": "bonus",
+       "points": 20
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $200M",
+       "detail": "bonus",
+       "points": 25
+      },
+      {
+       "kind": "box",
+       "label": "No. 1 at box office",
+       "detail": "1 weekend(s) × 20",
+       "points": 20
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 515,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 0
+     }
+    },
     {
      "title": "You Can See Everything",
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 98080617,
+     "gross": 96891214,
      "points": 333,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
+       "detail": "$96.9M",
+       "points": 96
       },
       {
        "kind": "box",
@@ -891,16 +720,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 175
+       "points": 177
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 158,
+      "box": 156,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 175
+      "other": 177
      }
     },
     {
@@ -908,14 +737,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 22959579,
-     "points": 327,
+     "gross": 23333165,
+     "points": 328,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$23.0M",
-       "points": 22
+       "detail": "$23.3M",
+       "points": 23
       },
       {
        "kind": "other",
@@ -926,7 +755,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 22,
+      "box": 23,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -938,13 +767,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 4508323,
+     "gross": 4558358,
      "points": 304,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$4.5M",
+       "detail": "$4.6M",
        "points": 4
       },
       {
@@ -1058,46 +887,53 @@
       "award": 0,
       "other": 10
      }
-    },
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Odyssey a lot of movies this year",
+   "total": 1580,
+   "estimated": 1580,
+   "other": 0,
+   "movies": [
     {
-     "title": "Avengers: Doomsday",
-     "status": "unreleased",
+     "title": "The Odyssey",
+     "status": "released before scoring window",
      "exact": true,
-     "release": null,
+     "release": "2026-07-17",
      "gross": null,
-     "points": 0,
-     "breakdown": [],
-     "boxEligible": true,
+     "points": 405,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 405
+      }
+     ],
+     "boxEligible": false,
      "byKind": {
       "box": 0,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 0
+      "other": 405
      }
-    }
-   ],
-   "rank": 4
-  },
-  {
-   "name": "ehootstein",
-   "total": 1305,
-   "estimated": 1305,
-   "other": 0,
-   "movies": [
+    },
     {
      "title": "You Can See Everything",
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 98080617,
+     "gross": 96891214,
      "points": 333,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
+       "detail": "$96.9M",
+       "points": 96
       },
       {
        "kind": "box",
@@ -1127,16 +963,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 175
+       "points": 177
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 158,
+      "box": 156,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 175
+      "other": 177
      }
     },
     {
@@ -1144,13 +980,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 4508323,
+     "gross": 4558358,
      "points": 304,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$4.5M",
+       "detail": "$4.6M",
        "points": 4
       },
       {
@@ -1170,18 +1006,42 @@
      }
     },
     {
+     "title": "The Debut",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 265,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 265
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 265
+     }
+    },
+    {
      "title": "I Play Rocky",
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 32748424,
-     "points": 172,
+     "gross": 33506086,
+     "points": 173,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$32.7M",
-       "points": 32
+       "detail": "$33.5M",
+       "points": 33
       },
       {
        "kind": "box",
@@ -1198,7 +1058,522 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 42,
+      "box": 43,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 130
+     }
+    },
+    {
+     "title": "Once Upon a Time in Harlem",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 50,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 50
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 50
+     }
+    },
+    {
+     "title": "Blue Heron",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 45,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 45
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 45
+     }
+    },
+    {
+     "title": "14th",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 5,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 5
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 5
+     }
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "name": "frickprick49",
+   "total": 1570,
+   "estimated": 1570,
+   "other": 0,
+   "movies": [
+    {
+     "title": "Avengers: Doomsday",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-12-18",
+     "gross": 365317242,
+     "points": 515,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$365.3M",
+       "points": 365
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $100M",
+       "detail": "bonus",
+       "points": 20
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $200M",
+       "detail": "bonus",
+       "points": 25
+      },
+      {
+       "kind": "box",
+       "label": "No. 1 at box office",
+       "detail": "1 weekend(s) × 20",
+       "points": 20
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 515,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 0
+     }
+    },
+    {
+     "title": "The Invite",
+     "status": "released before scoring window",
+     "exact": true,
+     "release": "2026-06-26",
+     "gross": null,
+     "points": 365,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 365
+      }
+     ],
+     "boxEligible": false,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 365
+     }
+    },
+    {
+     "title": "La Bola Negra",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-10-16",
+     "gross": 4558358,
+     "points": 304,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$4.6M",
+       "points": 4
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 300
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 4,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 300
+     }
+    },
+    {
+     "title": "The Debut",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 265,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 265
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 265
+     }
+    },
+    {
+     "title": "Hexed",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-11-25",
+     "gross": 50933377,
+     "points": 75,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$50.9M",
+       "points": 50
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 75,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 0
+     }
+    },
+    {
+     "title": "Blue Heron",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 45,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 45
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 45
+     }
+    },
+    {
+     "title": "Klara and the Sun",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 1,
+     "breakdown": [
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 1
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 1
+     }
+    },
+    {
+     "title": "Madden",
+     "status": "unreleased",
+     "exact": true,
+     "release": null,
+     "gross": null,
+     "points": 0,
+     "breakdown": [],
+     "boxEligible": true,
+     "byKind": {
+      "box": 0,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 0
+     }
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "name": "ehootstein",
+   "total": 1424,
+   "estimated": 1424,
+   "other": 0,
+   "movies": [
+    {
+     "title": "You Can See Everything",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-10-16",
+     "gross": 96891214,
+     "points": 333,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$96.9M",
+       "points": 96
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "No. 1 at box office",
+       "detail": "1 weekend(s) × 20",
+       "points": 20
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 177
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 156,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 177
+     }
+    },
+    {
+     "title": "La Bola Negra",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-10-16",
+     "gross": 4558358,
+     "points": 304,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$4.6M",
+       "points": 4
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 300
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 4,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 300
+     }
+    },
+    {
+     "title": "Dune: Part Three",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-12-18",
+     "gross": 78001145,
+     "points": 243,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$78.0M",
+       "points": 78
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 125
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 118,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 125
+     }
+    },
+    {
+     "title": "I Play Rocky",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-11-06",
+     "gross": 33506086,
+     "points": 173,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$33.5M",
+       "points": 33
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 130
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 43,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -1210,13 +1585,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-23",
-     "gross": 56436653,
+     "gross": 56490824,
      "points": 161,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$56.4M",
+       "detail": "$56.5M",
        "points": 56
       },
       {
@@ -1245,30 +1620,6 @@
       "audience": 0,
       "award": 0,
       "other": 80
-     }
-    },
-    {
-     "title": "Dune: Part Three",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 125,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 125
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 125
      }
     },
     {
@@ -1344,12 +1695,12 @@
      }
     }
    ],
-   "rank": 5
+   "rank": 6
   },
   {
    "name": "whalefall 4 best picture",
-   "total": 1255,
-   "estimated": 1255,
+   "total": 1374,
+   "estimated": 1374,
    "other": 0,
    "movies": [
     {
@@ -1357,14 +1708,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 98080617,
+     "gross": 96891214,
      "points": 333,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
+       "detail": "$96.9M",
+       "points": 96
       },
       {
        "kind": "box",
@@ -1394,16 +1745,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 175
+       "points": 177
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 158,
+      "box": 156,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 175
+      "other": 177
      }
     },
     {
@@ -1411,14 +1762,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 22959579,
-     "points": 327,
+     "gross": 23333165,
+     "points": 328,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$23.0M",
-       "points": 22
+       "detail": "$23.3M",
+       "points": 23
       },
       {
        "kind": "other",
@@ -1429,7 +1780,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 22,
+      "box": 23,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -1441,13 +1792,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 4508323,
+     "gross": 4558358,
      "points": 304,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$4.5M",
+       "detail": "$4.6M",
        "points": 4
       },
       {
@@ -1468,12 +1819,36 @@
     },
     {
      "title": "Dune: Part Three",
-     "status": "unreleased",
+     "status": "in theaters",
      "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 125,
+     "release": "2026-12-18",
+     "gross": 78001145,
+     "points": 243,
      "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$78.0M",
+       "points": 78
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
@@ -1483,7 +1858,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 0,
+      "box": 118,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -1592,12 +1967,12 @@
      }
     }
    ],
-   "rank": 6
+   "rank": 7
   },
   {
    "name": "waste49",
-   "total": 1185,
-   "estimated": 1185,
+   "total": 1315,
+   "estimated": 1315,
    "other": 0,
    "movies": [
     {
@@ -1605,14 +1980,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 293442933,
-     "points": 484,
+     "gross": 302162492,
+     "points": 496,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$293.4M",
-       "points": 293
+       "detail": "$302.2M",
+       "points": 302
       },
       {
        "kind": "box",
@@ -1672,16 +2047,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 1
+       "points": 4
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 483,
+      "box": 492,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 1
+      "other": 4
      }
     },
     {
@@ -1689,13 +2064,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 4508323,
+     "gross": 4558358,
      "points": 304,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$4.5M",
+       "detail": "$4.6M",
        "points": 4
       },
       {
@@ -1716,12 +2091,36 @@
     },
     {
      "title": "Dune: Part Three",
-     "status": "unreleased",
+     "status": "in theaters",
      "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 125,
+     "release": "2026-12-18",
+     "gross": 78001145,
+     "points": 243,
      "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$78.0M",
+       "points": 78
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
@@ -1731,7 +2130,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 0,
+      "box": 118,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -1815,13 +2214,13 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-25",
-     "gross": 11546860,
+     "gross": 11684740,
      "points": 11,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$11.5M",
+       "detail": "$11.7M",
        "points": 11
       }
      ],
@@ -1852,12 +2251,12 @@
      }
     }
    ],
-   "rank": 7
+   "rank": 8
   },
   {
    "name": "DuneOrDie",
-   "total": 1163,
-   "estimated": 1163,
+   "total": 1295,
+   "estimated": 1295,
    "other": 0,
    "movies": [
     {
@@ -1865,14 +2264,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 293442933,
-     "points": 484,
+     "gross": 302162492,
+     "points": 496,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$293.4M",
-       "points": 293
+       "detail": "$302.2M",
+       "points": 302
       },
       {
        "kind": "box",
@@ -1932,16 +2331,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 1
+       "points": 4
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 483,
+      "box": 492,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 1
+      "other": 4
      }
     },
     {
@@ -1949,14 +2348,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 22959579,
-     "points": 327,
+     "gross": 23333165,
+     "points": 328,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$23.0M",
-       "points": 22
+       "detail": "$23.3M",
+       "points": 23
       },
       {
        "kind": "other",
@@ -1967,7 +2366,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 22,
+      "box": 23,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -1975,18 +2374,66 @@
      }
     },
     {
-     "title": "Godzilla Minus Zero",
+     "title": "Dune: Part Three",
      "status": "in theaters",
      "exact": true,
-     "release": "2026-11-06",
-     "gross": 59765221,
-     "points": 144,
+     "release": "2026-12-18",
+     "gross": 78001145,
+     "points": 243,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$59.8M",
-       "points": 59
+       "detail": "$78.0M",
+       "points": 78
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "other",
+       "label": "Awards, bonuses & other",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": 125
+      }
+     ],
+     "boxEligible": true,
+     "byKind": {
+      "box": 118,
+      "critic": 0,
+      "audience": 0,
+      "award": 0,
+      "other": 125
+     }
+    },
+    {
+     "title": "Godzilla Minus Zero",
+     "status": "in theaters",
+     "exact": true,
+     "release": "2026-11-06",
+     "gross": 60083089,
+     "points": 145,
+     "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$60.1M",
+       "points": 60
       },
       {
        "kind": "box",
@@ -2015,7 +2462,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 104,
+      "box": 105,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -2023,41 +2470,17 @@
      }
     },
     {
-     "title": "Dune: Part Three",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 125,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 125
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 125
-     }
-    },
-    {
      "title": "Ramayana",
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 32342604,
+     "gross": 32462382,
      "points": 42,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$32.3M",
+       "detail": "$32.5M",
        "points": 32
       },
       {
@@ -2149,217 +2572,12 @@
      }
     }
    ],
-   "rank": 8
-  },
-  {
-   "name": "frickprick49",
-   "total": 1037,
-   "estimated": 1037,
-   "other": 0,
-   "movies": [
-    {
-     "title": "The Invite",
-     "status": "released before scoring window",
-     "exact": true,
-     "release": "2026-06-26",
-     "gross": null,
-     "points": 365,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 365
-      }
-     ],
-     "boxEligible": false,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 365
-     }
-    },
-    {
-     "title": "La Bola Negra",
-     "status": "in theaters",
-     "exact": true,
-     "release": "2026-10-16",
-     "gross": 4508323,
-     "points": 304,
-     "breakdown": [
-      {
-       "kind": "box",
-       "label": "Domestic box office",
-       "detail": "$4.5M",
-       "points": 4
-      },
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 300
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 4,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 300
-     }
-    },
-    {
-     "title": "The Debut",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 265,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 265
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 265
-     }
-    },
-    {
-     "title": "Hexed",
-     "status": "in theaters",
-     "exact": true,
-     "release": "2026-11-25",
-     "gross": 48568066,
-     "points": 57,
-     "breakdown": [
-      {
-       "kind": "box",
-       "label": "Domestic box office",
-       "detail": "$48.6M",
-       "points": 48
-      },
-      {
-       "kind": "box",
-       "label": "Cleared $25M",
-       "detail": "bonus",
-       "points": 10
-      },
-      {
-       "kind": "other",
-       "label": "Timing adjustment",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": -1
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 58,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": -1
-     }
-    },
-    {
-     "title": "Blue Heron",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 45,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 45
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 45
-     }
-    },
-    {
-     "title": "Klara and the Sun",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 1,
-     "breakdown": [
-      {
-       "kind": "other",
-       "label": "Awards, bonuses & other",
-       "detail": "inferred from Vulture's leaderboard",
-       "points": 1
-      }
-     ],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 1
-     }
-    },
-    {
-     "title": "Avengers: Doomsday",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 0,
-     "breakdown": [],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 0
-     }
-    },
-    {
-     "title": "Madden",
-     "status": "unreleased",
-     "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 0,
-     "breakdown": [],
-     "boxEligible": true,
-     "byKind": {
-      "box": 0,
-      "critic": 0,
-      "audience": 0,
-      "award": 0,
-      "other": 0
-     }
-    }
-   ],
    "rank": 9
   },
   {
    "name": "pickles69",
-   "total": 968,
-   "estimated": 968,
+   "total": 1086,
+   "estimated": 1086,
    "other": 0,
    "movies": [
     {
@@ -2391,14 +2609,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-10-16",
-     "gross": 98080617,
+     "gross": 96891214,
      "points": 333,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$98.1M",
-       "points": 98
+       "detail": "$96.9M",
+       "points": 96
       },
       {
        "kind": "box",
@@ -2428,26 +2646,50 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 175
+       "points": 177
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 158,
+      "box": 156,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 175
+      "other": 177
      }
     },
     {
      "title": "Dune: Part Three",
-     "status": "unreleased",
+     "status": "in theaters",
      "exact": true,
-     "release": null,
-     "gross": null,
-     "points": 125,
+     "release": "2026-12-18",
+     "gross": 78001145,
+     "points": 243,
      "breakdown": [
+      {
+       "kind": "box",
+       "label": "Domestic box office",
+       "detail": "$78.0M",
+       "points": 78
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $25M",
+       "detail": "bonus",
+       "points": 10
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $50M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $75M",
+       "detail": "bonus",
+       "points": 15
+      },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
@@ -2457,7 +2699,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 0,
+      "box": 118,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -2575,8 +2817,8 @@
   },
   {
    "name": "league first team",
-   "total": 963,
-   "estimated": 963,
+   "total": 965,
+   "estimated": 965,
    "other": 0,
    "movies": [
     {
@@ -2608,14 +2850,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 32748424,
-     "points": 172,
+     "gross": 33506086,
+     "points": 173,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$32.7M",
-       "points": 32
+       "detail": "$33.5M",
+       "points": 33
       },
       {
        "kind": "box",
@@ -2632,7 +2874,7 @@
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 42,
+      "box": 43,
       "critic": 0,
       "audience": 0,
       "award": 0,
@@ -2669,13 +2911,13 @@
      "exact": true,
      "release": null,
      "gross": null,
-     "points": 130,
+     "points": 131,
      "breakdown": [
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 130
+       "points": 131
       }
      ],
      "boxEligible": true,
@@ -2684,7 +2926,7 @@
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 130
+      "other": 131
      }
     },
     {
