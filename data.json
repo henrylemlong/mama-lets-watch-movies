@@ -1,6 +1,6 @@
 {
  "league": "Mama Lets Watch Movies",
- "generatedAt": "2026-12-29T22:08:17+00:00",
+ "generatedAt": "2026-12-30T22:41:59+00:00",
  "vultureUpdated": "December 29, 2026",
  "vultureSource": "https://www.vulture.com/static/leaderboard/production/cmuec30my000h3b7egrtm2p6h.json",
  "totalPlayersOverall": 31066,
@@ -17,14 +17,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 246095566,
+     "gross": 315385000,
      "points": 507,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$246.1M",
-       "points": 246
+       "detail": "$315.4M",
+       "points": 315
       },
       {
        "kind": "box",
@@ -84,16 +84,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 71
+       "points": 2
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 436,
+      "box": 505,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 71
+      "other": 2
      }
     },
     {
@@ -233,29 +233,29 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 11070962,
+     "gross": 7375293,
      "points": 151,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$11.1M",
-       "points": 11
+       "detail": "$7.4M",
+       "points": 7
       },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 140
+       "points": 144
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 11,
+      "box": 7,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 140
+      "other": 144
      }
     },
     {
@@ -320,14 +320,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 658408266,
+     "gross": 681545708,
      "points": 807,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$658.4M",
-       "points": 658
+       "detail": "$681.5M",
+       "points": 681
       },
       {
        "kind": "box",
@@ -387,16 +387,16 @@
        "kind": "other",
        "label": "Timing adjustment",
        "detail": "inferred from Vulture's leaderboard",
-       "points": -21
+       "points": -44
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 828,
+      "box": 851,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": -21
+      "other": -44
      }
     },
     {
@@ -458,7 +458,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 23784544,
+     "gross": 23827109,
      "points": 328,
      "breakdown": [
       {
@@ -518,29 +518,29 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-11",
-     "gross": 1165561,
+     "gross": 9203857,
      "points": 274,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$1.2M",
-       "points": 1
+       "detail": "$9.2M",
+       "points": 9
       },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 273
+       "points": 265
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 1,
+      "box": 9,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 273
+      "other": 265
      }
     },
     {
@@ -629,14 +629,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 658408266,
+     "gross": 681545708,
      "points": 807,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$658.4M",
-       "points": 658
+       "detail": "$681.5M",
+       "points": 681
       },
       {
        "kind": "box",
@@ -696,16 +696,16 @@
        "kind": "other",
        "label": "Timing adjustment",
        "detail": "inferred from Vulture's leaderboard",
-       "points": -21
+       "points": -44
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 828,
+      "box": 851,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": -21
+      "other": -44
      }
     },
     {
@@ -767,29 +767,29 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-11",
-     "gross": 1165561,
+     "gross": 9203857,
      "points": 274,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$1.2M",
-       "points": 1
+       "detail": "$9.2M",
+       "points": 9
       },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 273
+       "points": 265
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 1,
+      "box": 9,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 273
+      "other": 265
      }
     },
     {
@@ -797,14 +797,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-25",
-     "gross": 54970286,
+     "gross": 55605611,
      "points": 79,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$55.0M",
-       "points": 54
+       "detail": "$55.6M",
+       "points": 55
       },
       {
        "kind": "box",
@@ -817,15 +817,21 @@
        "label": "Cleared $50M",
        "detail": "bonus",
        "points": 15
+      },
+      {
+       "kind": "other",
+       "label": "Timing adjustment",
+       "detail": "inferred from Vulture's leaderboard",
+       "points": -1
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 79,
+      "box": 80,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 0
+      "other": -1
      }
     },
     {
@@ -907,14 +913,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 246095566,
+     "gross": 315385000,
      "points": 507,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$246.1M",
-       "points": 246
+       "detail": "$315.4M",
+       "points": 315
       },
       {
        "kind": "box",
@@ -974,16 +980,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 71
+       "points": 2
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 436,
+      "box": 505,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 71
+      "other": 2
      }
     },
     {
@@ -1039,7 +1045,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 23784544,
+     "gross": 23827109,
      "points": 328,
      "breakdown": [
       {
@@ -1300,29 +1306,29 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-11",
-     "gross": 1165561,
+     "gross": 9203857,
      "points": 274,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$1.2M",
-       "points": 1
+       "detail": "$9.2M",
+       "points": 9
       },
       {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 273
+       "points": 265
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 1,
+      "box": 9,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 273
+      "other": 265
      }
     },
     {
@@ -1330,7 +1336,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 34188938,
+     "gross": 34249890,
      "points": 173,
      "breakdown": [
       {
@@ -1447,14 +1453,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 116772876,
+     "gross": 180000000,
      "points": 371,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$116.8M",
-       "points": 116
+       "detail": "$180.0M",
+       "points": 180
       },
       {
        "kind": "box",
@@ -1481,19 +1487,37 @@
        "points": 20
       },
       {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 195
+       "points": 86
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 176,
+      "box": 285,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 195
+      "other": 86
      }
     },
     {
@@ -1555,7 +1579,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 23784544,
+     "gross": 23827109,
      "points": 328,
      "breakdown": [
       {
@@ -1750,14 +1774,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 116772876,
+     "gross": 180000000,
      "points": 371,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$116.8M",
-       "points": 116
+       "detail": "$180.0M",
+       "points": 180
       },
       {
        "kind": "box",
@@ -1784,19 +1808,37 @@
        "points": 20
       },
       {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 195
+       "points": 86
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 176,
+      "box": 285,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 195
+      "other": 86
      }
     },
     {
@@ -1888,7 +1930,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 34188938,
+     "gross": 34249890,
      "points": 173,
      "breakdown": [
       {
@@ -2047,14 +2089,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 246095566,
+     "gross": 315385000,
      "points": 507,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$246.1M",
-       "points": 246
+       "detail": "$315.4M",
+       "points": 315
       },
       {
        "kind": "box",
@@ -2114,16 +2156,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 71
+       "points": 2
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 436,
+      "box": 505,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 71
+      "other": 2
      }
     },
     {
@@ -2131,14 +2173,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 116772876,
+     "gross": 180000000,
      "points": 371,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$116.8M",
-       "points": 116
+       "detail": "$180.0M",
+       "points": 180
       },
       {
        "kind": "box",
@@ -2165,19 +2207,37 @@
        "points": 20
       },
       {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 195
+       "points": 86
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 176,
+      "box": 285,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 195
+      "other": 86
      }
     },
     {
@@ -2337,14 +2397,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-20",
-     "gross": 246095566,
+     "gross": 315385000,
      "points": 507,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$246.1M",
-       "points": 246
+       "detail": "$315.4M",
+       "points": 315
       },
       {
        "kind": "box",
@@ -2404,16 +2464,16 @@
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 71
+       "points": 2
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 436,
+      "box": 505,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 71
+      "other": 2
      }
     },
     {
@@ -2421,14 +2481,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 116772876,
+     "gross": 180000000,
      "points": 371,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$116.8M",
-       "points": 116
+       "detail": "$180.0M",
+       "points": 180
       },
       {
        "kind": "box",
@@ -2455,19 +2515,37 @@
        "points": 20
       },
       {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 195
+       "points": 86
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 176,
+      "box": 285,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 195
+      "other": 86
      }
     },
     {
@@ -2475,7 +2553,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 23784544,
+     "gross": 23827109,
      "points": 328,
      "breakdown": [
       {
@@ -2688,14 +2766,14 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-12-18",
-     "gross": 116772876,
+     "gross": 180000000,
      "points": 371,
      "breakdown": [
       {
        "kind": "box",
        "label": "Domestic box office",
-       "detail": "$116.8M",
-       "points": 116
+       "detail": "$180.0M",
+       "points": 180
       },
       {
        "kind": "box",
@@ -2722,19 +2800,37 @@
        "points": 20
       },
       {
+       "kind": "box",
+       "label": "Cleared $125M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $150M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
+       "kind": "box",
+       "label": "Cleared $175M",
+       "detail": "bonus",
+       "points": 15
+      },
+      {
        "kind": "other",
        "label": "Awards, bonuses & other",
        "detail": "inferred from Vulture's leaderboard",
-       "points": 195
+       "points": 86
       }
      ],
      "boxEligible": true,
      "byKind": {
-      "box": 176,
+      "box": 285,
       "critic": 0,
       "audience": 0,
       "award": 0,
-      "other": 195
+      "other": 86
      }
     },
     {
@@ -2935,7 +3031,7 @@
      "status": "in theaters",
      "exact": true,
      "release": "2026-11-06",
-     "gross": 34188938,
+     "gross": 34249890,
      "points": 173,
      "breakdown": [
       {
